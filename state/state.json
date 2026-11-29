@@ -62,6 +62,12 @@
    "text": "WWE LJN Superstars Wave 7 Cage Match Ring and Steiner Brothers Target Exclusive Preorders",
    "ts": 1795807953,
    "url": "https://toyhabits.com/wwe-ljn-superstars-wave-7-cage-match-ring-and-steiner-brothers-target-exclusive-preorders/"
+  },
+  {
+   "kind": "alert",
+   "text": "Follow this link to order \u2013 In stock at Target",
+   "ts": 1795958961,
+   "url": "https://goto.target.com/oNk0bn"
   }
  ],
  "feeds": {
@@ -73,18 +79,18 @@
   "https://toyhabits.com/feed/": {
    "etag": "\"0293c792bc3d361de4e993b0c7d011dc\"",
    "fails": 0,
-   "last_fetch": 1795954780,
+   "last_fetch": 1795958961,
    "last_modified": "Sun, 29 Nov 2026 04:56:37 GMT",
-   "next_ok": 1795955320.7004573,
+   "next_ok": 1795959501.294926,
    "status": "ok (unchanged)"
   },
   "https://wrestlingfigurenews.com/feed/": {
-   "etag": "W/\"11ff4d17b2954165cad1988b1c776b6f\"",
+   "etag": "W/\"6f1a4b13317a255dfa63b4c068a9d8fe\"",
    "fails": 0,
-   "last_fetch": 1795954780,
-   "last_modified": "Sun, 29 Nov 2026 04:12:17 GMT",
-   "next_ok": 1795955320.6754742,
-   "status": "ok (unchanged)"
+   "last_fetch": 1795958961,
+   "last_modified": "Sun, 29 Nov 2026 13:13:01 GMT",
+   "next_ok": 1795959501.1667538,
+   "status": "ok"
   }
  },
  "figures": {
@@ -129,6 +135,21 @@
    "sources": [
     "https://wrestlingfigurenews.com/2026/11/27/new-wwe-ljn-pre-orders-at-target-ultimate-warrior-steiner-bros-roman-reigns-more/",
     "https://wrestlingfigurenews.com/2026/11/27/ljn-pre-orders-on-wwe-shop-ultimate-warrior-steiner-bros-roman-reigns-more/"
+   ]
+  },
+  "follow-this-link-to-order": {
+   "first_seen": 1795958961,
+   "name": "Follow this link to order",
+   "release": null,
+   "retailers": {
+    "target": {
+     "status": "in_stock",
+     "updated": 1795958961,
+     "url": "https://goto.target.com/oNk0bn"
+    }
+   },
+   "sources": [
+    "https://wrestlingfigurenews.com/2026/11/29/hart-foundation-wwe-ljn-figures-available-now-at-target/"
    ]
   },
   "hart-foundation-tag-team-2-pack": {
@@ -258,13 +279,14 @@
  "last_alerts": {
   "british-bulldog-with-intercontinental-title|target|preorder": 1795797459.7211127,
   "cyndi-lauper|target|preorder": 1795797459.7211127,
+  "follow-this-link-to-order|target|in_stock": 1795958961.051527,
   "junk-yard-dog|target|preorder": 1795797459.7211127,
   "roman-reigns-tribal-chief|target|preorder": 1795797459.7211127,
   "steiner-brothers|target|preorder": 1795797459.7211127,
   "ultimate-warrior-and-wrestling-ring|target|preorder": 1795797459.7211127
  },
- "last_commit": 1795954780,
- "last_run": 1795954780,
+ "last_commit": 1795958961,
+ "last_run": 1795958961,
  "monthly_budget": 750.0,
  "paused": false,
  "purchases": [],
@@ -426,7 +448,9 @@
   "https://wrestlingfigurenews.com/?p=54749",
   "https://toyhabits.com/?p=159040",
   "https://toyhabits.com/?p=159074",
-  "https://wrestlingfigurenews.com/?p=54758"
+  "https://wrestlingfigurenews.com/?p=54758",
+  "https://wrestlingfigurenews.com/?p=54778",
+  "https://wrestlingfigurenews.com/?p=54771"
  ],
  "telegram": {
   "chat_id": 9261698237,
