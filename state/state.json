@@ -68,6 +68,12 @@
    "text": "Follow this link to order \u2013 In stock at Target",
    "ts": 1795958961,
    "url": "https://goto.target.com/oNk0bn"
+  },
+  {
+   "kind": "news",
+   "text": "Hart Foundation Mattel WWE LJN Superstars Tag Team 2-Pack In Stock at Target",
+   "ts": 1795990723,
+   "url": "https://toyhabits.com/hart-foundation-mattel-wwe-ljn-superstars-tag-team-2-pack-in-stock-at-target/"
   }
  ],
  "feeds": {
@@ -77,20 +83,20 @@
    "status": "disallowed by robots.txt"
   },
   "https://toyhabits.com/feed/": {
-   "etag": "\"ea610079d63956806da49d607f0ada5f\"",
+   "etag": "\"a6776533fdb9aa53ae0be9c5dd8566e5\"",
    "fails": 0,
-   "last_fetch": 1795987462,
-   "last_modified": "Sun, 29 Nov 2026 19:24:05 GMT",
-   "next_ok": 1795988002.63976,
-   "status": "ok (unchanged)"
+   "last_fetch": 1795990723,
+   "last_modified": "Sun, 29 Nov 2026 21:24:35 GMT",
+   "next_ok": 1795991263.1282308,
+   "status": "ok"
   },
   "https://wrestlingfigurenews.com/feed/": {
    "etag": "W/\"c480ce7f0c46d2b723f8a0648e6c59aa\"",
    "fails": 0,
-   "last_fetch": 1795987462,
+   "last_fetch": 1795990723,
    "last_modified": "Sun, 29 Nov 2026 19:48:34 GMT",
-   "next_ok": 1795988002.4914386,
-   "status": "ok"
+   "next_ok": 1795991263.0435653,
+   "status": "ok (unchanged)"
   }
  },
  "figures": {
@@ -285,8 +291,8 @@
   "steiner-brothers|target|preorder": 1795797459.7211127,
   "ultimate-warrior-and-wrestling-ring|target|preorder": 1795797459.7211127
  },
- "last_commit": 1795987462,
- "last_run": 1795987462,
+ "last_commit": 1795990723,
+ "last_run": 1795990722,
  "monthly_budget": 750.0,
  "paused": false,
  "purchases": [],
@@ -454,7 +460,8 @@
   "https://toyhabits.com/?p=159082",
   "https://toyhabits.com/?p=159054",
   "https://wrestlingfigurenews.com/?p=54785",
-  "https://wrestlingfigurenews.com/?p=54789"
+  "https://wrestlingfigurenews.com/?p=54789",
+  "https://toyhabits.com/?p=159098"
  ],
  "telegram": {
   "chat_id": 9261698237,
