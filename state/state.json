@@ -91,17 +91,17 @@
   "https://toyhabits.com/feed/": {
    "etag": "\"cdde6d15d8a64c527f035cd08dcefe2d\"",
    "fails": 0,
-   "last_fetch": 1796470613,
+   "last_fetch": 1796474219,
    "last_modified": "Sat, 05 Dec 2026 02:20:26 GMT",
-   "next_ok": 1796471153.522431,
+   "next_ok": 1796474759.2450588,
    "status": "ok (unchanged)"
   },
   "https://wrestlingfigurenews.com/feed/": {
    "etag": "W/\"f243b532fd7bc8cbaecc0c6d937ac5d0\"",
    "fails": 0,
-   "last_fetch": 1796470613,
+   "last_fetch": 1796474219,
    "last_modified": "Fri, 04 Dec 2026 12:56:15 GMT",
-   "next_ok": 1796471153.467201,
+   "next_ok": 1796474759.0609682,
    "status": "ok (unchanged)"
   }
  },
@@ -297,8 +297,8 @@
   "steiner-brothers|target|preorder": 1795797459.7211127,
   "ultimate-warrior-and-wrestling-ring|target|preorder": 1795797459.7211127
  },
- "last_commit": 1796470613,
- "last_run": 1796470613,
+ "last_commit": 1796474219,
+ "last_run": 1796474218,
  "monthly_budget": 750.0,
  "paused": false,
  "purchases": [],
