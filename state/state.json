@@ -90,19 +90,19 @@
   },
   "https://toyhabits.com/feed/": {
    "etag": "\"6dd09ec590b405581b2df38cbd6c1cef\"",
-   "fails": 1,
-   "last_fetch": 1797142815,
+   "fails": 0,
+   "last_fetch": 1797242319,
    "last_modified": "Sat, 12 Dec 2026 02:55:09 GMT",
-   "next_ok": 1797200195.5194857,
-   "status": "network error: ConnectionError"
+   "next_ok": 1797242859.991237,
+   "status": "ok (unchanged)"
   },
   "https://wrestlingfigurenews.com/feed/": {
-   "etag": "W/\"bde42e187fbf0c716d6865b2b3c234eb\"",
+   "etag": "W/\"7d41af4a2b9ff71857288352665d92fe\"",
    "fails": 0,
-   "last_fetch": 1797199555,
-   "last_modified": "Fri, 11 Dec 2026 01:38:29 GMT",
-   "next_ok": 1797200095.4410667,
-   "status": "ok (unchanged)"
+   "last_fetch": 1797242319,
+   "last_modified": "Mon, 14 Dec 2026 03:43:56 GMT",
+   "next_ok": 1797242859.8351872,
+   "status": "ok"
   }
  },
  "figures": {
@@ -297,8 +297,8 @@
   "steiner-brothers|target|preorder": 1795797459.7211127,
   "ultimate-warrior-and-wrestling-ring|target|preorder": 1795797459.7211127
  },
- "last_commit": 1797199595,
- "last_run": 1797199555,
+ "last_commit": 1797242320,
+ "last_run": 1797242319,
  "monthly_budget": 750.0,
  "paused": false,
  "purchases": [],
@@ -311,12 +311,12 @@
   "toyhabits.com": {
    "mode": "rules",
    "text": "# ======Raptive Begin======\n\t\t\nUser-agent: ChatGPT-User\nDisallow: /\n\t\t\t\nUser-agent: GPTBot\nDisallow: /\n\t\t\t\nUser-agent: anthropic-ai\nDisallow: /\n\t\t\t\nUser-agent: Claude-Web\nDisallow: /\t\t\n\t\t\t\nUser-agent: PiplBot\nDisallow: /\t\t\n\t\t\t\nUser-agent: CCbot\nDisallow: /\t\t\n\t\t\t\nUser-agent: FacebookBot\nDisallow: /\t\t\n\t\t\t\n# ======Raptive End======\n\t\t\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://toyhabits.com/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
-   "ts": 1797142815.3618515
+   "ts": 1797242320.264874
   },
   "wrestlingfigurenews.com": {
    "mode": "rules",
-   "text": "Sitemap: https://wrestlingfigurenews.com/sitemap.xml\nSitemap: https://wrestlingfigurenews.com/news-sitemap.xml\nUser-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php",
-   "ts": 1797142815.0921073
+   "text": "Sitemap: https://wrestlingfigurenews.com/sitemap.xml\nSitemap: https://wrestlingfigurenews.com/news-sitemap.xml\nUser-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\n",
+   "ts": 1797242319.9533732
   }
  },
  "seeded": true,
@@ -514,7 +514,9 @@
   "https://toyhabits.com/?p=159835",
   "https://toyhabits.com/?p=159871",
   "https://toyhabits.com/?p=159847",
-  "https://toyhabits.com/?p=159884"
+  "https://toyhabits.com/?p=159884",
+  "https://wrestlingfigurenews.com/?p=55365",
+  "https://wrestlingfigurenews.com/?p=55313"
  ],
  "telegram": {
   "chat_id": 9261698237,
