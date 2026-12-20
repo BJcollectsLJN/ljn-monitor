@@ -91,17 +91,17 @@
   "https://toyhabits.com/feed/": {
    "etag": "\"27449db6ffdd3cf7ab6372a318613a17\"",
    "fails": 0,
-   "last_fetch": 1797717400,
+   "last_fetch": 1797765079,
    "last_modified": "Sat, 19 Dec 2026 00:56:36 GMT",
-   "next_ok": 1797748667.819475,
-   "status": "robots.txt unreachable"
+   "next_ok": 1797765619.7380295,
+   "status": "ok (unchanged)"
   },
   "https://wrestlingfigurenews.com/feed/": {
    "etag": "W/\"96ab3e8bd52eacf436882cbf90ecc875\"",
    "fails": 0,
-   "last_fetch": 1797745172,
+   "last_fetch": 1797765079,
    "last_modified": "Sat, 19 Dec 2026 19:17:58 GMT",
-   "next_ok": 1797745712.1079557,
+   "next_ok": 1797765619.6297805,
    "status": "ok (unchanged)"
   }
  },
@@ -297,8 +297,8 @@
   "steiner-brothers|target|preorder": 1795797459.7211127,
   "ultimate-warrior-and-wrestling-ring|target|preorder": 1795797459.7211127
  },
- "last_commit": 1797745172,
- "last_run": 1797745171,
+ "last_commit": 1797765080,
+ "last_run": 1797765079,
  "monthly_budget": 750.0,
  "paused": false,
  "purchases": [],
@@ -311,7 +311,7 @@
   "toyhabits.com": {
    "mode": "rules",
    "text": "# ======Raptive Begin======\n\t\t\nUser-agent: ChatGPT-User\nDisallow: /\n\t\t\t\nUser-agent: GPTBot\nDisallow: /\n\t\t\t\nUser-agent: anthropic-ai\nDisallow: /\n\t\t\t\nUser-agent: Claude-Web\nDisallow: /\t\t\n\t\t\t\nUser-agent: PiplBot\nDisallow: /\t\t\n\t\t\t\nUser-agent: CCbot\nDisallow: /\t\t\n\t\t\t\nUser-agent: FacebookBot\nDisallow: /\t\t\n\t\t\t\n# ======Raptive End======\n\t\t\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://toyhabits.com/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
-   "ts": 1797637133.4979799
+   "ts": 1797765080.0111446
   },
   "wrestlingfigurenews.com": {
    "mode": "rules",
