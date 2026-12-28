@@ -89,19 +89,19 @@
    "status": "disallowed by robots.txt"
   },
   "https://toyhabits.com/feed/": {
-   "etag": "\"00f6c32757c0bbcc875907e069cf4d82\"",
+   "etag": "\"407ad5e963a27647eba9c3c6246b1123\"",
    "fails": 0,
-   "last_fetch": 1798426572,
-   "last_modified": "Sun, 27 Dec 2026 03:53:23 GMT",
-   "next_ok": 1798427112.4542181,
-   "status": "ok (unchanged)"
+   "last_fetch": 1798455704,
+   "last_modified": "Mon, 28 Dec 2026 05:22:13 GMT",
+   "next_ok": 1798456244.7793748,
+   "status": "ok"
   },
   "https://wrestlingfigurenews.com/feed/": {
    "etag": "W/\"4a59f4d0a66de0e563c6a21494ff86a0\"",
    "fails": 0,
-   "last_fetch": 1798426572,
+   "last_fetch": 1798455704,
    "last_modified": "Sun, 20 Dec 2026 15:19:50 GMT",
-   "next_ok": 1798427112.397102,
+   "next_ok": 1798456244.6589174,
    "status": "ok (unchanged)"
   }
  },
@@ -291,8 +291,8 @@
  "last_alerts": {
   "follow-this-link-to-order|target|in_stock": 1795958961.051527
  },
- "last_commit": 1798426572,
- "last_run": 1798426572,
+ "last_commit": 1798455705,
+ "last_run": 1798455704,
  "monthly_budget": 750.0,
  "paused": false,
  "purchases": [],
