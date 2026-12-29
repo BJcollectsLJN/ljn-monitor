@@ -89,19 +89,19 @@
    "status": "disallowed by robots.txt"
   },
   "https://toyhabits.com/feed/": {
-   "etag": "\"407ad5e963a27647eba9c3c6246b1123\"",
+   "etag": "\"a2cdb8a552930f5f7e56a02d9ef00f21\"",
    "fails": 0,
-   "last_fetch": 1798493264,
-   "last_modified": "Mon, 28 Dec 2026 05:22:13 GMT",
-   "next_ok": 1798493804.9544601,
-   "status": "ok (unchanged)"
+   "last_fetch": 1798516608,
+   "last_modified": "Tue, 29 Dec 2026 01:57:07 GMT",
+   "next_ok": 1798517148.869889,
+   "status": "ok"
   },
   "https://wrestlingfigurenews.com/feed/": {
    "etag": "W/\"4a59f4d0a66de0e563c6a21494ff86a0\"",
    "fails": 0,
-   "last_fetch": 1798493264,
+   "last_fetch": 1798516608,
    "last_modified": "Sun, 20 Dec 2026 15:19:50 GMT",
-   "next_ok": 1798493804.8508575,
+   "next_ok": 1798517148.8034236,
    "status": "ok (unchanged)"
   }
  },
@@ -291,8 +291,8 @@
  "last_alerts": {
   "follow-this-link-to-order|target|in_stock": 1795958961.051527
  },
- "last_commit": 1798493265,
- "last_run": 1798493264,
+ "last_commit": 1798516609,
+ "last_run": 1798516608,
  "monthly_budget": 750.0,
  "paused": false,
  "purchases": [],
@@ -305,12 +305,12 @@
   "toyhabits.com": {
    "mode": "rules",
    "text": "# ======Raptive Begin======\n\t\t\nUser-agent: ChatGPT-User\nDisallow: /\n\t\t\t\nUser-agent: GPTBot\nDisallow: /\n\t\t\t\nUser-agent: anthropic-ai\nDisallow: /\n\t\t\t\nUser-agent: Claude-Web\nDisallow: /\t\t\n\t\t\t\nUser-agent: PiplBot\nDisallow: /\t\t\n\t\t\t\nUser-agent: CCbot\nDisallow: /\t\t\n\t\t\t\nUser-agent: FacebookBot\nDisallow: /\t\t\n\t\t\t\n# ======Raptive End======\n\t\t\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://toyhabits.com/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
-   "ts": 1798413073.6400282
+   "ts": 1798516608.9758728
   },
   "wrestlingfigurenews.com": {
    "mode": "rules",
-   "text": "Sitemap: https://wrestlingfigurenews.com/sitemap.xml\nSitemap: https://wrestlingfigurenews.com/news-sitemap.xml\nUser-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\n",
-   "ts": 1798413073.5590022
+   "text": "Sitemap: https://wrestlingfigurenews.com/sitemap.xml\nSitemap: https://wrestlingfigurenews.com/news-sitemap.xml\nUser-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php",
+   "ts": 1798516608.857148
   }
  },
  "seeded": true,
