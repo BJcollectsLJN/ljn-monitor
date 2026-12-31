@@ -89,19 +89,19 @@
    "status": "disallowed by robots.txt"
   },
   "https://toyhabits.com/feed/": {
-   "etag": "\"ede4d8ee093cf4f27598500e75f801eb\"",
+   "etag": "\"49f67f80bc161c84054cd5ffee60b4f5\"",
    "fails": 0,
-   "last_fetch": 1798685498,
-   "last_modified": "Wed, 30 Dec 2026 22:37:59 GMT",
-   "next_ok": 1798686038.167837,
+   "last_fetch": 1798712494,
+   "last_modified": "Thu, 31 Dec 2026 05:54:43 GMT",
+   "next_ok": 1798713034.9494977,
    "status": "ok"
   },
   "https://wrestlingfigurenews.com/feed/": {
    "etag": "W/\"4a59f4d0a66de0e563c6a21494ff86a0\"",
    "fails": 0,
-   "last_fetch": 1798685498,
+   "last_fetch": 1798712494,
    "last_modified": "Sun, 20 Dec 2026 15:19:50 GMT",
-   "next_ok": 1798686038.0608196,
+   "next_ok": 1798713034.7691593,
    "status": "ok (unchanged)"
   }
  },
@@ -289,8 +289,8 @@
   }
  },
  "last_alerts": {},
- "last_commit": 1798685499,
- "last_run": 1798685497,
+ "last_commit": 1798712495,
+ "last_run": 1798712494,
  "monthly_budget": 750.0,
  "paused": false,
  "purchases": [],
@@ -303,12 +303,12 @@
   "toyhabits.com": {
    "mode": "rules",
    "text": "# ======Raptive Begin======\n\t\t\nUser-agent: ChatGPT-User\nDisallow: /\n\t\t\t\nUser-agent: GPTBot\nDisallow: /\n\t\t\t\nUser-agent: anthropic-ai\nDisallow: /\n\t\t\t\nUser-agent: Claude-Web\nDisallow: /\t\t\n\t\t\t\nUser-agent: PiplBot\nDisallow: /\t\t\n\t\t\t\nUser-agent: CCbot\nDisallow: /\t\t\n\t\t\t\nUser-agent: FacebookBot\nDisallow: /\t\t\n\t\t\t\n# ======Raptive End======\n\t\t\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://toyhabits.com/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
-   "ts": 1798618945.523961
+   "ts": 1798712495.1724591
   },
   "wrestlingfigurenews.com": {
    "mode": "rules",
    "text": "Sitemap: https://wrestlingfigurenews.com/sitemap.xml\nSitemap: https://wrestlingfigurenews.com/news-sitemap.xml\nUser-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\n",
-   "ts": 1798618945.2933977
+   "ts": 1798712494.9150686
   }
  },
  "seeded": true,
