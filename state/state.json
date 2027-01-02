@@ -89,19 +89,19 @@
    "status": "disallowed by robots.txt"
   },
   "https://toyhabits.com/feed/": {
-   "etag": "\"3ba86e4aa5b5d608530d3b6627b1ccbc\"",
+   "etag": "\"6c37ae9574c55624bf759f6a5cbe9a9f\"",
    "fails": 0,
-   "last_fetch": 1798853442,
-   "last_modified": "Sat, 02 Jan 2027 00:04:20 GMT",
-   "next_ok": 1798853982.3349016,
+   "last_fetch": 1798878555,
+   "last_modified": "Sat, 02 Jan 2027 01:49:52 GMT",
+   "next_ok": 1798879095.0806453,
    "status": "ok"
   },
   "https://wrestlingfigurenews.com/feed/": {
    "etag": "W/\"a2a17c5d75e52ad606356ca2e6a5a6da\"",
    "fails": 0,
-   "last_fetch": 1798853442,
+   "last_fetch": 1798878555,
    "last_modified": "Fri, 01 Jan 2027 19:47:45 GMT",
-   "next_ok": 1798853982.208971,
+   "next_ok": 1798879095.0456753,
    "status": "ok (unchanged)"
   }
  },
@@ -289,8 +289,8 @@
   }
  },
  "last_alerts": {},
- "last_commit": 1798853442,
- "last_run": 1798853442,
+ "last_commit": 1798878555,
+ "last_run": 1798878554,
  "monthly_budget": 750.0,
  "paused": false,
  "purchases": [],
@@ -562,7 +562,9 @@
   "https://toyhabits.com/?p=160407",
   "https://toyhabits.com/?p=160319",
   "https://toyhabits.com/?p=161133",
-  "https://toyhabits.com/?p=161097"
+  "https://toyhabits.com/?p=161097",
+  "https://toyhabits.com/?p=161046",
+  "https://toyhabits.com/?p=161078"
  ],
  "telegram": {
   "chat_id": 9261698237,
